@@ -95,15 +95,3 @@ GitHub: [@elshenawy-dev](https://github.com/elshenawy-dev)
 ---
 
 *Built as a C# learning project to practice programming fundamentals through a practical pharmacy inventory scenario.*
-
-## Screenshots
-
-### Project Structure
-
-![Project structure](docs/screenshots/project-structure.webp)
-
-### Application Registration Flow
-
-![Application registration flow](docs/screenshots/registration-flow.webp)
-
-> The screenshots show the current project organization and the initial product-registration flow. Additional screenshots of the main menu, reports, search, and stock updates can be added later for a more complete showcase.
